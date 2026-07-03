@@ -1,0 +1,5 @@
+C:\Users\Lim\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a471b3c8fe26a03eaa2f336\QQMailClient\bin\Release\net10.0-windows\win-x64\publish\QQMailClient.pdb
+C:\Users\Lim\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a471b3c8fe26a03eaa2f336\QQMailClient\bin\Release\net10.0-windows\win-x64\publish\Microsoft.Web.WebView2.Core.xml
+C:\Users\Lim\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a471b3c8fe26a03eaa2f336\QQMailClient\bin\Release\net10.0-windows\win-x64\publish\Microsoft.Web.WebView2.WinForms.xml
+C:\Users\Lim\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a471b3c8fe26a03eaa2f336\QQMailClient\bin\Release\net10.0-windows\win-x64\publish\Microsoft.Web.WebView2.Wpf.xml
+C:\Users\Lim\AppData\Roaming\TRAE SOLO CN\ModularData\ai-agent\work-mode-projects\6a471b3c8fe26a03eaa2f336\QQMailClient\bin\Release\net10.0-windows\win-x64\publish\QQMailClient.exe
